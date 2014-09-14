@@ -1,1 +1,1 @@
-Welcome to the atango wiki!
+* [ぁ単語が動くようになるまでの手順](https://github.com/kuhaku/atango/wiki/ぁ単語が動くようになるまでの手順)
