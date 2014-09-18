@@ -9,7 +9,8 @@
 `"font": "/usr/share/fonts/truetype/migmix/migu-1m-regular.ttf",`
 
 # Mac OSX Mavericks
-1. Download [the provision script for Mac](https://raw.githubusercontent.com/kuhaku/atango/master/setup/mac_provision.sh) (e.g.) '$ curl -O https://raw.githubusercontent.com/kuhaku/atango/master/setup/mac_provision.sh'
+1. Download [the provision script for Mac](https://raw.githubusercontent.com/kuhaku/atango/master/setup/mac_provision.sh)
+(e.g.) `$ curl -O https://raw.githubusercontent.com/kuhaku/atango/master/setup/mac_provision.sh`
 2. Execute the provision script by Bash. If required password, input it. `$ bash mac_provision.sh`
 3. Execute `$ nosetests /work/atango/`
 4. If you would like to generate word map image in word count job, install Microsoft Office for Mac or modify 'font' in /work/atango/cfg/atango.json as following:
