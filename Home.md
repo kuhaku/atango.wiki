@@ -1,1 +1,1 @@
-* [ぁ単語が動くようになるまでの手順](https://github.com/kuhaku/atango/wiki/ぁ単語が動くようになるまでの手順)
+* [ぁ単語が動くようになるまでの手順](https://github.com/kuhaku/atango/wiki/ぁ単語が動くようになるまでの手順) [[English](https://github.com/kuhaku/atango/wiki/Installation)]
